@@ -1,6 +1,3 @@
-# noteddeals-mcp
-Remote read-only MCP server for Noted Deals — search US price drops, posted price history, and spec-based buying guides.
-
 # Noted Deals MCP Server
 
 A free, public, read-only **Model Context Protocol (MCP)** server for [Noted Deals](https://noteddeals.com) — search current US deals, inspect posted price history, and find specification-based buying guides from any MCP-compatible AI assistant.
