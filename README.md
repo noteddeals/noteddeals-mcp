@@ -2,6 +2,12 @@
 
 A free, public, read-only **Model Context Protocol (MCP)** server for [Noted Deals](https://noteddeals.com) — search current US deals, inspect posted price history, and find specification-based buying guides from any MCP-compatible AI assistant.
 
+[![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Noted%20Deals&connectorUrl=https%3A%2F%2Fnoteddeals.com%2Fmcp)
+
+- **Official MCP Registry:** `com.noteddeals/mcp`
+- **Glama Listing & Inspector:** https://glama.ai/mcp/connectors/com.noteddeals/mcp
+- **Open Pricing Datasets (CC BY 4.0):** https://noteddeals.com/data
+- **Free Shopping Calculators:** https://noteddeals.com/tools
 - **Remote Endpoint:** `https://noteddeals.com/mcp`
 - **Transport:** Streamable HTTP (stateless JSON-RPC `POST`)
 - **Authentication:** None required (no API key, no account)
